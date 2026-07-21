@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Reservation | CafeCorner</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="container">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-mug-hot"></i>
+
+            <h2>CafeCorner</h2>
+
+        </div>
+
+        <nav class="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="menu.html">Menu</a></li>
+
+                <li><a href="gallery.html">Gallery</a></li>
+
+                <li><a href="reservation.html"
+                        class="active">Reservation</a></li>
+
+                <li><a href="order.html">Order</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li><a href="login.html">Login</a></li>
+
+            </ul>
+
+        </nav>
+
+        <div class="menu-toggle">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ================= PAGE BANNER ================= -->
+
+<section class="page-banner">
+
+    <div class="container">
+
+        <h1>Reserve Your Table</h1>
+
+        <p>
+
+            Book your favorite table in advance
+            and enjoy a relaxing coffee experience.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= RESERVATION FORM ================= -->
+
+<section class="reservation-section">
+
+    <div class="container reservation-container">
+
+        <div class="reservation-image">
+
+            <img src="images/reservation.jpg"
+                alt="Reservation">
+
+        </div>
+
+        <div class="reservation-form">
+
+            <h2>
+
+                Book A Table
+
+            </h2>
+
+            <form>
+
+                <div class="input-group">
+
+                    <input type="text"
+                        placeholder="Full Name"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="email"
+                        placeholder="Email Address"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="tel"
+                        placeholder="Phone Number"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="number"
+                        placeholder="Number of Guests"
+                        min="1"
+                        max="20"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="date"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="time"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <textarea
+                        rows="5"
+                        placeholder="Special Request (Optional)"></textarea>
+
+                </div>
+
+                <button class="btn">
+
+                    Reserve Now
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WHY RESERVE ================= -->
+
+<section class="why-us">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Benefits</span>
+
+            <h2>Why Reserve With Us?</h2>
+
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <i class="fa-solid fa-chair"></i>
+
+                <h3>Guaranteed Seating</h3>
+
+                <p>
+
+                    Your table will be ready
+                    before you arrive.
+
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h3>No Waiting</h3>
+
+                <p>
+
+                    Skip long queues
+                    during busy hours.
+
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <i class="fa-solid fa-gift"></i>
+
+                <h3>Special Offers</h3>
+
+                <p>
+
+                    Get exclusive discounts
+                    on selected reservations.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= OPENING HOURS ================= -->
+
+<section class="opening-hours">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Visit Us</span>
+
+            <h2>Opening Hours</h2>
+
+        </div>
+
+        <div class="hours-grid">
+
+            <div class="hour-card">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <h3>Monday - Friday</h3>
+
+                <p>9:00 AM - 10:00 PM</p>
+
+            </div>
+
+            <div class="hour-card">
+
+                <i class="fa-solid fa-calendar-week"></i>
+
+                <h3>Saturday</h3>
+
+                <p>10:00 AM - 11:00 PM</p>
+
+            </div>
+
+            <div class="hour-card">
+
+                <i class="fa-solid fa-sun"></i>
+
+                <h3>Sunday</h3>
+
+                <p>10:00 AM - 9:00 PM</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT INFO ================= -->
+
+<section class="contact-info">
+
+    <div class="container contact-grid">
+
+        <div class="contact-box">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Address</h3>
+
+            <p>123 Coffee Street, New Delhi, India</p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <h3>Phone</h3>
+
+            <p>+91 98765 43210</p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <h3>Email</h3>
+
+            <p>info@cafecorner.com</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MAP ================= -->
+
+<section class="map-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Location</span>
+
+            <h2>Find Us</h2>
+
+        </div>
+
+        <iframe
+            src="https://www.google.com/maps?q=Connaught+Place+New+Delhi&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Frequently Asked Questions</span>
+
+            <h2>Reservation FAQs</h2>
+
+        </div>
+
+        <div class="faq-item">
+
+            <h3>Can I cancel my reservation?</h3>
+
+            <p>Yes, reservations can be cancelled up to 2 hours before your booking time.</p>
+
+        </div>
+
+        <div class="faq-item">
+
+            <h3>Is there any reservation fee?</h3>
+
+            <p>No. Table reservations are completely free.</p>
+
+        </div>
+
+        <div class="faq-item">
+
+            <h3>Can I reserve for large groups?</h3>
+
+            <p>Yes, we welcome group bookings. Please mention the number of guests in the form.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <div class="container newsletter-container">
+
+        <h2>Stay Updated</h2>
+
+        <p>
+
+            Subscribe to receive our latest offers,
+            events, and seasonal coffee specials.
+
+        </p>
+
+        <form>
+
+            <input type="email"
+                   placeholder="Enter Your Email"
+                   required>
+
+            <button class="btn">
+
+                Subscribe
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container footer-container">
+
+        <div class="footer-box">
+
+            <h2>CafeCorner</h2>
+
+            <p>
+
+                Premium coffee, delicious food,
+                and unforgettable experiences.
+
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 CafeCorner | All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
